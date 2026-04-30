@@ -1,0 +1,512 @@
+{
+  "game": "Ronda",
+  "source": "https://fr.wikipedia.org/wiki/Ronda_(jeu_de_cartes)",
+  "deck": {
+    "total_cards": 40,
+    "type": "Spanish 40-card deck",
+    "ranks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12
+    ],
+    "missing_ranks": [
+      8,
+      9
+    ],
+    "suits": [
+      "coin",
+      "cup",
+      "sword",
+      "club"
+    ]
+  },
+  "cards": [
+    {
+      "id": "coin_1",
+      "file": "coin_1.png",
+      "rank": 1,
+      "name": "Ace",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_2",
+      "file": "coin_2.png",
+      "rank": 2,
+      "name": "Two",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_3",
+      "file": "coin_3.png",
+      "rank": 3,
+      "name": "Three",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_4",
+      "file": "coin_4.png",
+      "rank": 4,
+      "name": "Four",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_5",
+      "file": "coin_5.png",
+      "rank": 5,
+      "name": "Five",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_6",
+      "file": "coin_6.png",
+      "rank": 6,
+      "name": "Six",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_7",
+      "file": "coin_7.png",
+      "rank": 7,
+      "name": "Seven",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_10",
+      "file": "coin_10.png",
+      "rank": 10,
+      "name": "Jack",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_11",
+      "file": "coin_11.png",
+      "rank": 11,
+      "name": "Knight",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "coin_12",
+      "file": "coin_12.png",
+      "rank": 12,
+      "name": "King",
+      "suit": {
+        "key": "coin",
+        "english": "Coins",
+        "french": "Deniers",
+        "spanish": "Oros"
+      }
+    },
+    {
+      "id": "cup_1",
+      "file": "cup_1.png",
+      "rank": 1,
+      "name": "Ace",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_2",
+      "file": "cup_2.png",
+      "rank": 2,
+      "name": "Two",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_3",
+      "file": "cup_3.png",
+      "rank": 3,
+      "name": "Three",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_4",
+      "file": "cup_4.png",
+      "rank": 4,
+      "name": "Four",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_5",
+      "file": "cup_5.png",
+      "rank": 5,
+      "name": "Five",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_6",
+      "file": "cup_6.png",
+      "rank": 6,
+      "name": "Six",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_7",
+      "file": "cup_7.png",
+      "rank": 7,
+      "name": "Seven",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_10",
+      "file": "cup_10.png",
+      "rank": 10,
+      "name": "Jack",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_11",
+      "file": "cup_11.png",
+      "rank": 11,
+      "name": "Knight",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "cup_12",
+      "file": "cup_12.png",
+      "rank": 12,
+      "name": "King",
+      "suit": {
+        "key": "cup",
+        "english": "Cups",
+        "french": "Coupes",
+        "spanish": "Copas"
+      }
+    },
+    {
+      "id": "sword_1",
+      "file": "sword_1.png",
+      "rank": 1,
+      "name": "Ace",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_2",
+      "file": "sword_2.png",
+      "rank": 2,
+      "name": "Two",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_3",
+      "file": "sword_3.png",
+      "rank": 3,
+      "name": "Three",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_4",
+      "file": "sword_4.png",
+      "rank": 4,
+      "name": "Four",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_5",
+      "file": "sword_5.png",
+      "rank": 5,
+      "name": "Five",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_6",
+      "file": "sword_6.png",
+      "rank": 6,
+      "name": "Six",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_7",
+      "file": "sword_7.png",
+      "rank": 7,
+      "name": "Seven",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_10",
+      "file": "sword_10.png",
+      "rank": 10,
+      "name": "Jack",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_11",
+      "file": "sword_11.png",
+      "rank": 11,
+      "name": "Knight",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "sword_12",
+      "file": "sword_12.png",
+      "rank": 12,
+      "name": "King",
+      "suit": {
+        "key": "sword",
+        "english": "Swords",
+        "french": "Epees",
+        "spanish": "Espadas"
+      }
+    },
+    {
+      "id": "club_1",
+      "file": "club_1.png",
+      "rank": 1,
+      "name": "Ace",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_2",
+      "file": "club_2.png",
+      "rank": 2,
+      "name": "Two",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_3",
+      "file": "club_3.png",
+      "rank": 3,
+      "name": "Three",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_4",
+      "file": "club_4.png",
+      "rank": 4,
+      "name": "Four",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_5",
+      "file": "club_5.png",
+      "rank": 5,
+      "name": "Five",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_6",
+      "file": "club_6.png",
+      "rank": 6,
+      "name": "Six",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_7",
+      "file": "club_7.png",
+      "rank": 7,
+      "name": "Seven",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_10",
+      "file": "club_10.png",
+      "rank": 10,
+      "name": "Jack",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_11",
+      "file": "club_11.png",
+      "rank": 11,
+      "name": "Knight",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    },
+    {
+      "id": "club_12",
+      "file": "club_12.png",
+      "rank": 12,
+      "name": "King",
+      "suit": {
+        "key": "club",
+        "english": "Clubs",
+        "french": "Batons",
+        "spanish": "Bastos"
+      }
+    }
+  ]
+}
